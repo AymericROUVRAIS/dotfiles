@@ -23,7 +23,7 @@ setopt SHARE_HISTORY
 bindkey '^R' history-incremental-search-backward
 
 # Basic bash-like key bindings
-bindkey -e                          # Emacs key bindings (Bash-like)
+bindkey -e                         # Emacs key bindings (Bash-like)
 autoload -Uz up-line-or-search     # Enable history search like Bash
 autoload -Uz down-line-or-search
 zle -N up-line-or-search
