@@ -97,6 +97,28 @@ luasnip.add_snippets("tex", {
     r2 = i(4)
   })),
 
+
+  s("tab", fmta([[
+\begin{table}[htbp]
+  \caption{<cap>}\label{tab:<ref>}
+  \begin{center}
+  \begin{tabular}{cc}
+    \toprule
+    <title1> & <title2>
+    \midrule
+    <a> & <b> \\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+\end{table} ]], {
+    cap = i(1),
+    ref = i(2),
+    title1 = i(3),
+    title2 = i(4),
+    a = i(5),
+    b = i(6)
+  })),
+
   -- Pseudo code
   s("pscode", fmta([[
 \begin{algorithm}[H]
