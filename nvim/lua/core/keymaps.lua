@@ -5,6 +5,9 @@ vim.g.maplocalleader = ' '
 -- Set ù as ^ without deadkey
 vim.keymap.set('n', 'ù', '^')
 vim.keymap.set('v', 'ù', '^')
+-- Remove F1 keybind to help
+vim.keymap.set({'n','i','v'}, '<F1>', '<Esc>')
+vim.keymap.set({'n','i','v'}, '<D-F1>', '<Esc>')
 
 -- Telescope
 vim.keymap.set('n', '<leader>ff', ':Telescope find_files<cr>')
@@ -12,8 +15,8 @@ vim.keymap.set('n', '<leader>fp', ':Telescope git_files<cr>')
 vim.keymap.set('n', '<leader>fz', ':Telescope live_grep<cr>')
 vim.keymap.set('n', '<leader>fo', ':Telescope oldfiles<cr>')
 -- Find files from home directory
-vim.keymap.set("n", "<leader>fh", function()
-  require("telescope.builtin").find_files({ cwd = vim.fn.expand("~") })
+vim.keymap.set('n', '<leader>fh', function()
+  require('telescope.builtin').find_files({ cwd = vim.fn.expand('~') })
 end)
 
 -- NvimTree
